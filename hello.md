@@ -7,6 +7,7 @@ Esto es una prueba en local
 - mouredev
 - braismoure
 - Abiezerk
+- figueroaPerezOmar 
 - davidgosp
 - agustinlopezdev
 - geroschmidt
