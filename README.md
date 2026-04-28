@@ -7,6 +7,17 @@
 
 ![](./Media/header.jpg)
 
+
+-
+Parrafo de mi experiencia:
+Los comandos de Git en momentos son algo confusos, pero github ayuda mucho con el paso a paso para subir los repositorios y clonarlos.
+No tengo tantos problemas al subirlos, el único problema es a la 
+hora de visualizar los cambios en la consola, ya que siempre tengo
+que revisar el repositorio para verificar con los commit
+
+-
+
+
 ### Proyecto realizado durante emisiones en directo desde [Twitch](https://twitch.tv/mouredev)
 
 > ##### Si consideras útil el curso, apóyalo haciendo "★ Star" en el repositorio. ¡Gracias!
